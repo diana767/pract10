@@ -7,7 +7,45 @@
     </ApplicationDefinition>
   </ItemGroup>
   <ItemGroup>
+    <Compile Update="Pages\AddPacient.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\IzmPacient.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\ListPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\Priom.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\Registr.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\Registr2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
     <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\AddPacient.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\IzmPacient.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\ListPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\Priom.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\Registr.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\Registr2.xaml">
       <SubType>Designer</SubType>
     </Page>
   </ItemGroup>

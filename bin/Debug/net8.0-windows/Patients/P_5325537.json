@@ -1,0 +1,33 @@
+{
+  "Name": "23",
+  "LastName": "90",
+  "MiddleName": "23",
+  "Birthday": "32",
+  "LastAppointment": "23.10.2025",
+  "LastDoctor": 22785,
+  "Diagnosis": "орпри",
+  "Recomendations": "лрппи",
+  "Id": 5325537,
+  "AppointmentHistories": [
+    {
+      "Date": "23.10.2025",
+      "DoctorId": 22785,
+      "Diagnosis": "ПМРИМПО",
+      "Recomendations": "РОПМРПМРО",
+      "DoctorLastName": "ПППП",
+      "DoctorName": "ПППППП",
+      "DoctorMiddleName": "ППППП",
+      "DoctorFullName": "ПППП ПППППП ППППП"
+    },
+    {
+      "Date": "23.10.2025",
+      "DoctorId": 22785,
+      "Diagnosis": "орпри",
+      "Recomendations": "лрппи",
+      "DoctorLastName": "ПППП",
+      "DoctorName": "ПППППП",
+      "DoctorMiddleName": "ППППП",
+      "DoctorFullName": "ПППП ПППППП ППППП"
+    }
+  ]
+}

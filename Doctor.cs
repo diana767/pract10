@@ -48,6 +48,7 @@ namespace _7
             set { _id = value; OnPropertyChanged(); }
         }
 
+
         public event PropertyChangedEventHandler PropertyChanged;
         protected void OnPropertyChanged([CallerMemberName] string propName = null)
         {

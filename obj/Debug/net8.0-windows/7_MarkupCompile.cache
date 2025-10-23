@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
 C:\Users\User\Desktop\7\App.xaml
-11407045341
+7223906944
 
-61732214266
+12-804244467
 1981124507420
-MainWindow.xaml;
+MainWindow.xaml;Pages\AddPacient.xaml;Pages\IzmPacient.xaml;Pages\ListPage.xaml;Pages\Priom.xaml;Pages\Registr.xaml;Pages\Registr2.xaml;
 
 False
 
