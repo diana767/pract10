@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
 C:\Users\User\Desktop\7\App.xaml
-7223906944
+12761782564
 
-14-2054398869
+161518119529
 1981124507420
-MainWindow.xaml;Pages\AddPacient.xaml;Pages\IzmPacient.xaml;Pages\ListPage.xaml;Pages\Priom.xaml;Pages\Registr.xaml;Pages\Registr2.xaml;
+MainWindow.xaml;Pages\AddPacient.xaml;Pages\IzmPacient.xaml;Pages\ListPage.xaml;Pages\Priom.xaml;Pages\Registr.xaml;Pages\Registr2.xaml;Styles\Colors\DarkTheme.xaml;Styles\Colors\DefaultColors.xaml;Styles\Theme\Default.xaml;Styles\UI\Button.xaml;Styles\UI\Common.xaml;
 
 True
 

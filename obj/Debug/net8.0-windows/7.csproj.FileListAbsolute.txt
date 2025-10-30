@@ -31,3 +31,10 @@ C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Pages\Priom.baml
 C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Pages\Registr.baml
 C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Pages\Registr2.baml
 C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Pages\IzmPacient.baml
+C:\Users\User\Desktop\7\bin\Debug\net8.0-windows\7.dll.config
+C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Styles\Colors\DarkTheme.baml
+C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Styles\Colors\DefaultColors.baml
+C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Styles\Theme\Default.baml
+C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\App.baml
+C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Styles\UI\Common.baml

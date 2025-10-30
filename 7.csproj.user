@@ -48,5 +48,20 @@
     <Page Update="Pages\Registr2.xaml">
       <SubType>Designer</SubType>
     </Page>
+    <Page Update="Styles\Colors\DarkTheme.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Styles\Colors\DefaultColors.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Styles\Theme\Default.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Styles\UI\Button.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Styles\UI\Common.xaml">
+      <SubType>Designer</SubType>
+    </Page>
   </ItemGroup>
 </Project>

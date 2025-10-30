@@ -4,24 +4,23 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       mc:Ignorable="d" 
-      d:DesignHeight="450" d:DesignWidth="800"
+      d:DesignHeight="500" d:DesignWidth="800"
       Title="AddPacient"
-      Background="#E6E6FA">
+        Background="{DynamicResource WindowBackground}">
 
     <Grid>
-        <StackPanel Margin="8">
-            <!-- Убрал DataContext из XAML -->
-            <TextBlock Text="Форма Добавление пациента" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+        <StackPanel Style="{StaticResource FormStackPanelStyle}">
+            <TextBlock Text="Форма Добавление пациента" Style="{StaticResource HeaderTextStyle}"/>
             <TextBlock Text="Фамилия:"/>
-            <TextBox Text="{Binding LastName, Mode=TwoWay}" Width="320" Height="20" Background="White" Margin="0,2,0,5"/>
+            <TextBox Text="{Binding LastName, Mode=TwoWay}"/>
             <TextBlock Text="Имя:"/>
-            <TextBox Text="{Binding Name, Mode=TwoWay}" Width="320" Height="20" Background="White" Margin="0,2,0,5"/>
+            <TextBox Text="{Binding Name, Mode=TwoWay}"/>
             <TextBlock Text="Отчество:"/>
-            <TextBox Text="{Binding MiddleName, Mode=TwoWay}" Width="320" Height="20" Background="White" Margin="0,2,0,5"/>
+            <TextBox Text="{Binding MiddleName, Mode=TwoWay}"/>
             <TextBlock Text="Дата рождения:"/>
-            <TextBox Text="{Binding Birthday, Mode=TwoWay}" Width="320" Height="20" Background="White" Margin="0,2,0,5"/>
-            <Button Content="Добавить пациента" Click="AddPatientButton_Click" Width="150" Height="30" Margin="0,8,0,0" HorizontalAlignment="Center"/>
-            <Button Content="Назад" Click="BackButton_Click" Width="150" Height="30" Margin="0,8,0,0" HorizontalAlignment="Center"/>
+            <TextBox Text="{Binding Birthday, Mode=TwoWay}"/>
+            <Button Content="Добавить пациента" Click="AddPatientButton_Click" Style="{StaticResource AddButton}"/>
+            <Button Content="Назад" Click="BackButton_Click" Style="{StaticResource NavigationButtonStyle}"/>
         </StackPanel>
     </Grid>
 </Page>

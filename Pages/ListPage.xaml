@@ -5,64 +5,59 @@
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:_7.Pages"
       mc:Ignorable="d" 
-      d:DesignHeight="450" d:DesignWidth="800"
-      Background="#E6E6FA"
-      Title="ListPage">
+      d:DesignHeight="600" d:DesignWidth="800"
+      Title="ListPage"
+      Background="{DynamicResource WindowBackground}">
 
-    <Grid>
+    <Grid Style="{StaticResource PageGridStyle}">
         <Grid.ColumnDefinitions>
-            <ColumnDefinition/>
-            <ColumnDefinition/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
-            <RowDefinition Height="50"/>
+            <RowDefinition Height="Auto"/>
             <RowDefinition Height="*"/>
-            <RowDefinition Height="50"/>
+            <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <StackPanel Orientation="Horizontal">
-            <Button Margin="5" Padding="5" Click="AddButton_Click">Создать пациента</Button>
-            <Button Margin="5" Padding="5" Click="Priom_Click">Начать приём</Button>
-            <Button Margin="5" Padding="5" Click="DeleteItem_Click">Удалить пациента</Button>
+       
+        <StackPanel Grid.Row="0" Grid.ColumnSpan="2" Style="{StaticResource ButtonPanelStyle}">
+            <Button Click="AddButton_Click" Style="{StaticResource AddButton}"/>
+            <Button Content="Начать приём" Click="Priom_Click" Style="{StaticResource ActionButton}"/>
+            <Button Click="DeleteItem_Click" Style="{StaticResource DeleteButton}"/>
         </StackPanel>
 
        
-        <StackPanel Grid.Row="1">
-            <TextBlock Text="Список пациентов:" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+        <StackPanel Grid.Row="1" Grid.Column="0" Style="{StaticResource ContentPanelStyle}">
+            <TextBlock Text="Список пациентов:" Style="{StaticResource HeaderTextStyle}"/>
 
-            <ListView
-                Grid.Row="1"
-                ItemsSource="{Binding Patients}"
-                SelectedItem="{Binding SelectedPatient}"
-                Margin="5"
-                Height="350">
-
+            <ListView ItemsSource="{Binding Patients}" SelectedItem="{Binding SelectedPatient}" Style="{StaticResource ListViewStyle}">
                 <ListView.ItemTemplate>
                     <DataTemplate>
-                        <Border BorderBrush="LightGray" BorderThickness="1" Margin="2" Padding="5">
+                        <Border Style="{StaticResource ListItemBorderStyle}">
                             <StackPanel>
-                                <StackPanel Orientation="Horizontal">
-                                    <TextBlock Text="ID: " FontWeight="Bold"/>
+                                <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                                    <TextBlock Text="ID: " Style="{StaticResource BoldTextStyle}"/>
                                     <TextBlock Text="{Binding Id}"/>
                                 </StackPanel>
-                                <StackPanel Orientation="Horizontal">
-                                    <TextBlock Text="ФИО: " FontWeight="Bold"/>
+                                <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                                    <TextBlock Text="ФИО: " Style="{StaticResource BoldTextStyle}"/>
                                     <TextBlock Text="{Binding LastName}"/>
                                     <TextBlock Text=" "/>
                                     <TextBlock Text="{Binding Name}"/>
                                     <TextBlock Text=" "/>
                                     <TextBlock Text="{Binding MiddleName}"/>
                                 </StackPanel>
-                                <StackPanel Orientation="Horizontal">
-                                    <TextBlock Text="Дата рождения: " FontWeight="Bold"/>
+                                <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                                    <TextBlock Text="Дата рождения: " Style="{StaticResource BoldTextStyle}"/>
                                     <TextBlock Text="{Binding Birthday}"/>
                                 </StackPanel>
-                                <StackPanel Orientation="Horizontal">
-                                    <TextBlock Text="Последний прием: " FontWeight="Bold"/>
+                                <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                                    <TextBlock Text="Последний прием: " Style="{StaticResource BoldTextStyle}"/>
                                     <TextBlock Text="{Binding LastAppointment}"/>
                                 </StackPanel>
-                                <StackPanel Orientation="Horizontal">
-                                    <TextBlock Text="Последний врач: " FontWeight="Bold"/>
+                                <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                                    <TextBlock Text="Последний врач: " Style="{StaticResource BoldTextStyle}"/>
                                     <TextBlock Text="{Binding LastDoctor}"/>
                                 </StackPanel>
                             </StackPanel>
@@ -73,37 +68,39 @@
         </StackPanel>
 
        
-        <StackPanel Grid.Row="1" Grid.Column="1" Margin="8">
-            <TextBlock Text="Текущий врач" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+        <StackPanel Grid.Row="1" Grid.Column="1" Style="{StaticResource ContentPanelStyle}">
+            <TextBlock Text="Текущий врач" Style="{StaticResource HeaderTextStyle}"/>
 
-            <StackPanel Orientation="Horizontal" Margin="0,2">
-                <TextBlock Text="Фамилия:" Width="100"/>
-                <TextBlock Text="{Binding CurrentDoctor.LastName}" FontWeight="Bold" Foreground="DarkBlue"/>
-            </StackPanel>
-            <StackPanel Orientation="Horizontal" Margin="0,2">
-                <TextBlock Text="Имя:" Width="100"/>
-                <TextBlock Text="{Binding CurrentDoctor.Name}" FontWeight="Bold" Foreground="DarkBlue"/>
-            </StackPanel>
-            <StackPanel Orientation="Horizontal" Margin="0,2">
-                <TextBlock Text="Отчество:" Width="100"/>
-                <TextBlock Text="{Binding CurrentDoctor.MiddleName}" FontWeight="Bold" Foreground="DarkBlue"/>
-            </StackPanel>
-            <StackPanel Orientation="Horizontal" Margin="0,2">
-                <TextBlock Text="Специальность:" Width="100"/>
-                <TextBlock Text="{Binding CurrentDoctor.Specialisation}" FontWeight="Bold" Foreground="DarkGreen"/>
-            </StackPanel>
-            <StackPanel Orientation="Horizontal" Margin="0,2">
-                <TextBlock Text="ID:" Width="100"/>
-                <TextBlock Text="{Binding CurrentDoctor.Id}" FontWeight="Bold" Foreground="Red"/>
-            </StackPanel>
+            <Border Style="{StaticResource RoundedPanelStyle}">
+                <StackPanel>
+                    <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                        <TextBlock Text="Фамилия:" Style="{StaticResource LabelTextStyle}"/>
+                        <TextBlock Text="{Binding CurrentDoctor.LastName}" Style="{StaticResource ValueTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                        <TextBlock Text="Имя:" Style="{StaticResource LabelTextStyle}"/>
+                        <TextBlock Text="{Binding CurrentDoctor.Name}" Style="{StaticResource ValueTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                        <TextBlock Text="Отчество:" Style="{StaticResource LabelTextStyle}"/>
+                        <TextBlock Text="{Binding CurrentDoctor.MiddleName}" Style="{StaticResource ValueTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                        <TextBlock Text="Специальность:" Style="{StaticResource LabelTextStyle}"/>
+                        <TextBlock Text="{Binding CurrentDoctor.Specialisation}" Style="{StaticResource SpecialValueTextStyle}"/>
+                    </StackPanel>
+                    <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                        <TextBlock Text="ID:" Style="{StaticResource LabelTextStyle}"/>
+                        <TextBlock Text="{Binding CurrentDoctor.Id}" Style="{StaticResource IdValueTextStyle}"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
         </StackPanel>
 
         
-        <StackPanel Orientation="Horizontal" Grid.Row="2" Grid.ColumnSpan="2" Background="LightGray">
-            <StackPanel Margin="8">
-                <TextBlock Text="Информация о состоянии системы: " FontWeight="Bold" Margin="0,0,0,5"/>
-                <TextBlock x:Name="SystemInfoText" Text="Врачей: 0, Пациентов: 0, Всего: 0"/>
-            </StackPanel>
+        <StackPanel Grid.Row="2" Grid.ColumnSpan="2" Style="{StaticResource SystemInfoPanelStyle}">
+            <TextBlock Text="Информация о состоянии системы:" Style="{StaticResource BoldTextStyle}"/>
+            <TextBlock x:Name="SystemInfoText" Text="Врачей: 0, Пациентов: 0, Всего: 0"/>
         </StackPanel>
     </Grid>
 </Page>

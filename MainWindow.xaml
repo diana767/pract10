@@ -5,10 +5,17 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:_7"
         mc:Ignorable="d"
-        FontSize="10"
-        Background="#E6E6FA"
+        FontSize="10" 
         Title="Система приёма пациентов" Height="852" Width="960">
-    <Grid>
-        <Frame Name="MainFrame"></Frame>
-    </Grid>
+    <DockPanel>
+       
+        <Menu DockPanel.Dock="Top" Background="{DynamicResource ButtonBackground}">
+            <MenuItem Header="Настройки">
+                <MenuItem Header="Сменить тему" Click="ChangeThemeButton_Click"/>
+            </MenuItem>
+        </Menu>
+
+       
+        <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
+    </DockPanel>
 </Window>

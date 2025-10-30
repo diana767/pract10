@@ -23,7 +23,11 @@ namespace _7
             MainFrame.Navigate(new Registr());
 
         }
+        private void ChangeThemeButton_Click(object sender, RoutedEventArgs e)
+        {
+            ThemeHelper.Toggle();
+        }
 
-        
+       
     }
 }

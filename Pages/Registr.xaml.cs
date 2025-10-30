@@ -9,13 +9,17 @@ using System.Windows.Controls;
 namespace _7.Pages
 {
     public partial class Registr : Page
+
     {
+      
+
         private List<Doctor> doctors = new List<Doctor>();
 
         public Registr()
         {
             InitializeComponent();
             LoadDoctors();
+           
         }
 
         private void LoadDoctors()

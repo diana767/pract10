@@ -9,6 +9,8 @@ using System.Windows.Controls;
 
 namespace _7.Pages
 {
+
+
     public partial class ListPage : Page
     {
         public ObservableCollection<Patient> Patients { get; set; } = new();
@@ -18,15 +20,6 @@ namespace _7.Pages
         private List<Doctor> doctors = new List<Doctor>();
         private List<Patient> patients = new List<Patient>();
 
-        public ListPage()
-        {
-            InitializeComponent();
-            this.DataContext = this; 
-            LoadDoctorsAndPatients();
-            UpdateSystemInfo();
-        }
-
-       
         public ListPage(Doctor doctor)
         {
             InitializeComponent();
@@ -35,6 +28,9 @@ namespace _7.Pages
             LoadDoctorsAndPatients();
             UpdateSystemInfo();
         }
+
+       
+      
 
         private void LoadDoctorsAndPatients()
         {

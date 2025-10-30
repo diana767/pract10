@@ -3,32 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\7\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\registr2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\registr2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\styles\\theme\\default.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:styles\\theme\\default.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\priom.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\priom.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\addpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\addpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\registr.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\registr.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\addpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\addpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\styles\\colors\\defaultcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:styles\\colors\\defaultcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\izmpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\izmpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\styles\\ui\\common.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:styles\\ui\\common.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -39,6 +55,14 @@
       "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\izmpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\styles\\ui\\common.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:styles\\ui\\common.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -47,44 +71,79 @@
       "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\registr2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\priom.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\priom.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\registr2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\registr2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\izmpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\izmpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\registr.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\registr.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\addpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\addpacient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\priom.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\priom.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\pages\\addpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:pages\\addpacient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|C:\\Users\\User\\Desktop\\7\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\7.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:7.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|c:\\users\\user\\desktop\\7\\7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{764E22C7-D730-47C1-8469-7A78947D8F37}|7.csproj|solutionrelative:7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ee34aec267e065140087abd7fd236fad482e6d3ee1f4162ad1b181c8d9923474\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Patients\\P_8196534.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net8.0-windows\\Patients\\P_8196534.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_44088.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net8.0-windows\\Doctors\\D_44088.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -94,79 +153,16 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AddPacient.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\AddPacient.xaml.cs",
-              "RelativeDocumentMoniker": "Pages\\AddPacient.xaml.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\AddPacient.xaml.cs",
-              "RelativeToolTip": "Pages\\AddPacient.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T16:15:45.556Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\MainWindow.xaml.cs*",
-              "RelativeToolTip": "MainWindow.xaml.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-13T15:00:56.17Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ListPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\ListPage.xaml.cs",
-              "RelativeDocumentMoniker": "Pages\\ListPage.xaml.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\ListPage.xaml.cs*",
-              "RelativeToolTip": "Pages\\ListPage.xaml.cs*",
-              "ViewState": "AgIAAGUAAAAAAAAAAAD4v5AAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T04:28:42.76Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-13T15:01:04.583Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Registr.xaml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr.xaml",
-              "RelativeDocumentMoniker": "Pages\\Registr.xaml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr.xaml",
-              "RelativeToolTip": "Pages\\Registr.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-20T04:12:00.648Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Priom.xaml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\Priom.xaml",
               "RelativeDocumentMoniker": "Pages\\Priom.xaml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\Priom.xaml",
-              "RelativeToolTip": "Pages\\Priom.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\Priom.xaml*",
+              "RelativeToolTip": "Pages\\Priom.xaml*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-10-21T15:03:50.726Z",
               "EditorCaption": ""
@@ -174,19 +170,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Doctor.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Doctor.cs",
-              "RelativeDocumentMoniker": "Doctor.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Doctor.cs",
-              "RelativeToolTip": "Doctor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T09:42:05.293Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "ListPage.xaml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\ListPage.xaml",
               "RelativeDocumentMoniker": "Pages\\ListPage.xaml",
@@ -198,67 +181,43 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Pacient.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pacient.cs",
-              "RelativeDocumentMoniker": "Pacient.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pacient.cs",
-              "RelativeToolTip": "Pacient.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAkwGwAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T09:42:23.559Z",
+              "DocumentIndex": 1,
+              "Title": "Button.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Styles\\UI\\Button.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Button.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Styles\\UI\\Button.xaml",
+              "RelativeToolTip": "Styles\\UI\\Button.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T04:27:15.785Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Priom.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\Priom.xaml.cs",
-              "RelativeDocumentMoniker": "Pages\\Priom.xaml.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\Priom.xaml.cs",
-              "RelativeToolTip": "Pages\\Priom.xaml.cs",
-              "ViewState": "AgIAANsAAAAAAAAAAAAuwPwAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T15:55:01.308Z",
+              "DocumentIndex": 7,
+              "Title": "DefaultColors.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Styles\\Colors\\DefaultColors.xaml",
+              "RelativeDocumentMoniker": "Styles\\Colors\\DefaultColors.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Styles\\Colors\\DefaultColors.xaml",
+              "RelativeToolTip": "Styles\\Colors\\DefaultColors.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T12:33:30.555Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Registr2.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr2.xaml.cs",
-              "RelativeDocumentMoniker": "Pages\\Registr2.xaml.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr2.xaml.cs",
-              "RelativeToolTip": "Pages\\Registr2.xaml.cs",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAtwHoAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T04:44:14.843Z",
+              "DocumentIndex": 6,
+              "Title": "AddPacient.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\AddPacient.xaml",
+              "RelativeDocumentMoniker": "Pages\\AddPacient.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\AddPacient.xaml",
+              "RelativeToolTip": "Pages\\AddPacient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-21T15:00:31.14Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "IzmPacient.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\IzmPacient.xaml.cs",
-              "RelativeDocumentMoniker": "Pages\\IzmPacient.xaml.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\IzmPacient.xaml.cs",
-              "RelativeToolTip": "Pages\\IzmPacient.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T16:25:03.68Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 0,
               "Title": "Registr2.xaml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr2.xaml",
               "RelativeDocumentMoniker": "Pages\\Registr2.xaml",
@@ -270,33 +229,43 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "D_86847.json",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json",
-              "RelativeDocumentMoniker": "bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json",
-              "RelativeToolTip": "bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-23T04:36:16.725Z",
+              "DocumentIndex": 5,
+              "Title": "Registr.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr.xaml",
+              "RelativeDocumentMoniker": "Pages\\Registr.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr.xaml",
+              "RelativeToolTip": "Pages\\Registr.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-20T04:12:00.648Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "P_8043395.json",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json",
-              "RelativeDocumentMoniker": "bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json",
-              "RelativeToolTip": "bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-23T04:36:25.974Z",
+              "DocumentIndex": 2,
+              "Title": "Default.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Styles\\Theme\\Default.xaml",
+              "RelativeDocumentMoniker": "Styles\\Theme\\Default.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Styles\\Theme\\Default.xaml",
+              "RelativeToolTip": "Styles\\Theme\\Default.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T04:24:55.021Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 8,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Styles\\Colors\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "Styles\\Colors\\DarkTheme.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Styles\\Colors\\DarkTheme.xaml",
+              "RelativeToolTip": "Styles\\Colors\\DarkTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T04:31:38.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "IzmPacient.xaml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\IzmPacient.xaml",
               "RelativeDocumentMoniker": "Pages\\IzmPacient.xaml",
@@ -308,30 +277,194 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Common.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Styles\\UI\\Common.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Common.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Styles\\UI\\Common.xaml",
+              "RelativeToolTip": "Styles\\UI\\Common.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-30T05:17:22.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-13T15:01:04.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IzmPacient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\IzmPacient.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\IzmPacient.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\IzmPacient.xaml.cs",
+              "RelativeToolTip": "Pages\\IzmPacient.xaml.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowDsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:25:03.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\ListPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\ListPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T04:28:42.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Common.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Styles\\UI\\Common.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Common.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Styles\\UI\\Common.xaml",
+              "RelativeToolTip": "Styles\\UI\\Common.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-30T05:04:40.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Pacient.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pacient.cs",
+              "RelativeDocumentMoniker": "Pacient.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pacient.cs",
+              "RelativeToolTip": "Pacient.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAIAwwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T09:42:23.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 16,
+              "Title": "Registr2.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr2.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\Registr2.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr2.xaml.cs",
+              "RelativeToolTip": "Pages\\Registr2.xaml.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowHoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T04:44:14.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "Registr.xaml.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr.xaml.cs",
               "RelativeDocumentMoniker": "Pages\\Registr.xaml.cs",
               "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\Registr.xaml.cs",
               "RelativeToolTip": "Pages\\Registr.xaml.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAYwDoAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwE4AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T04:33:05.716Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "AddPacient.xaml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\AddPacient.xaml",
-              "RelativeDocumentMoniker": "Pages\\AddPacient.xaml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\AddPacient.xaml",
-              "RelativeToolTip": "Pages\\AddPacient.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-21T15:00:31.14Z"
+              "WhenOpened": "2025-10-20T04:33:05.716Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
+              "Title": "Priom.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\Priom.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\Priom.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\Priom.xaml.cs",
+              "RelativeToolTip": "Pages\\Priom.xaml.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAjwMYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:55:01.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddPacient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Pages\\AddPacient.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\AddPacient.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Pages\\AddPacient.xaml.cs",
+              "RelativeToolTip": "Pages\\AddPacient.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAewC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:15:45.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T04:29:17.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T04:39:47.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-28T12:38:21.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:00:56.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
               "Title": "AssemblyInfo.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\AssemblyInfo.cs",
               "RelativeDocumentMoniker": "AssemblyInfo.cs",
@@ -343,19 +476,104 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "D_47652.json",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json",
-              "RelativeDocumentMoniker": "bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json",
-              "ToolTip": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json",
-              "RelativeToolTip": "bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-16T06:21:19.984Z"
+              "DocumentIndex": 25,
+              "Title": "ThemeHelper.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\ThemeHelper.cs",
+              "RelativeDocumentMoniker": "ThemeHelper.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\ThemeHelper.cs",
+              "RelativeToolTip": "ThemeHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T04:35:59.937Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 26,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Doctor.cs",
+              "RelativeDocumentMoniker": "Doctor.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Doctor.cs",
+              "RelativeToolTip": "Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T09:42:05.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Properties\\Settings.settings",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\Properties\\Settings.settings",
+              "RelativeToolTip": "Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-10-28T14:30:23.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "7.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\7.csproj",
+              "RelativeDocumentMoniker": "7.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\7.csproj",
+              "RelativeToolTip": "7.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-27T04:23:19.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "7",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\7.csproj",
+              "RelativeDocumentMoniker": "7.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\7.csproj",
+              "RelativeToolTip": "7.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-27T04:34:14.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ee34aec267e065140087abd7fd236fad482e6d3ee1f4162ad1b181c8d9923474\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\ee34aec267e065140087abd7fd236fad482e6d3ee1f4162ad1b181c8d9923474\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ee34aec267e065140087abd7fd236fad482e6d3ee1f4162ad1b181c8d9923474\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\ee34aec267e065140087abd7fd236fad482e6d3ee1f4162ad1b181c8d9923474\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAOgBAAAAAAAAAAAuwP8BAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:36:40.384Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "P_8043395.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json",
+              "RelativeDocumentMoniker": "bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json",
+              "RelativeToolTip": "bin\\Debug\\net8.0-windows\\Patients\\P_8043395.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T04:36:25.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "D_44088.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_44088.json",
+              "RelativeDocumentMoniker": "bin\\Debug\\net8.0-windows\\Doctors\\D_44088.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_44088.json",
+              "RelativeToolTip": "bin\\Debug\\net8.0-windows\\Doctors\\D_44088.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-27T03:44:42.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
               "Title": "P_8196534.json",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Patients\\P_8196534.json",
               "RelativeDocumentMoniker": "bin\\Debug\\net8.0-windows\\Patients\\P_8196534.json",
@@ -364,6 +582,30 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-10-16T06:21:11.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "D_86847.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json",
+              "RelativeDocumentMoniker": "bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json",
+              "RelativeToolTip": "bin\\Debug\\net8.0-windows\\Doctors\\D_86847.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T04:36:16.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "D_47652.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json",
+              "RelativeDocumentMoniker": "bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\7\\bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json",
+              "RelativeToolTip": "bin\\Debug\\net8.0-windows\\Doctors\\D_47652.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-16T06:21:19.984Z"
             }
           ]
         }

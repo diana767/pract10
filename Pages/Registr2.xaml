@@ -5,28 +5,26 @@
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:_7.Pages"
       mc:Ignorable="d" 
-      d:DesignHeight="450" d:DesignWidth="800"
-      Background="#E6E6FA"
-      Title="Registr2">
+      Title="Registr2"
+      Background="{DynamicResource WindowBackground}">
 
     <Grid>
-        <StackPanel Margin="8">
-            <TextBlock Text="Форма регистрации пользователя" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,8"/>
-            <TextBlock Text="Фамилия:"/>
-            <TextBox Text="{Binding LastName, Mode=TwoWay}" Width="180" Height="20" Background="White" Margin="0,2,0,5"/>
-            <TextBlock Text="Имя:"/>
-            <TextBox Text="{Binding Name, Mode=TwoWay}" Width="180" Height="20" Background="White" Margin="0,2,0,5"/>
-            <TextBlock Text="Отчество:"/>
-            <TextBox Text="{Binding MiddleName, Mode=TwoWay}" Width="180" Height="20" Background="White" Margin="0,2,0,5"/>
-            <TextBlock Text="Специальность:"/>
-            <TextBox Text="{Binding Specialisation, Mode=TwoWay}" Width="180" Height="20" Background="White" Margin="0,2,0,5"/>
-            <TextBlock Text="Пароль:"/>
-           
-            <PasswordBox x:Name="PasswordBox" PasswordChanged="PasswordBox_PasswordChanged" Width="180" Height="20" Background="White" Margin="0,2,0,5"/>
-            <TextBlock Text="Подтверждение пароля:"/>
-            <PasswordBox x:Name="ConfirmPasswordBox" Width="180" Height="20" Background="White" Margin="0,2,0,5"/>
-            <Button Content="Зарегистрироваться" Click="RegisterButton_Click" Width="120" Height="25" Margin="0,8,0,0" HorizontalAlignment="Center"/>
-            <Button Content="Назад" Click="BackButton_Click" Width="120" Height="25" Margin="0,8,0,0"/>
+        <StackPanel Style="{StaticResource FormStackPanelStyle}">
+            <TextBlock Text="Форма регистрации пользователя" Style="{StaticResource HeaderTextStyle}"/>
+            <TextBlock Text="Фамилия:" Style="{StaticResource SubHeaderTextStyle}"/>
+            <TextBox Text="{Binding LastName, Mode=TwoWay}"/>
+            <TextBlock Text="Имя:" Style="{StaticResource SubHeaderTextStyle}"/>
+            <TextBox Text="{Binding Name, Mode=TwoWay}"/>
+            <TextBlock Text="Отчество:" Style="{StaticResource SubHeaderTextStyle}"/>
+            <TextBox Text="{Binding MiddleName, Mode=TwoWay}"/>
+            <TextBlock Text="Специальность:" Style="{StaticResource SubHeaderTextStyle}"/>
+            <TextBox Text="{Binding Specialisation, Mode=TwoWay}"/>
+            <TextBlock Text="Пароль:" Style="{StaticResource SubHeaderTextStyle}"/>
+            <PasswordBox x:Name="PasswordBox" PasswordChanged="PasswordBox_PasswordChanged"/>
+            <TextBlock Text="Подтверждение пароля:" Style="{StaticResource SubHeaderTextStyle}"/>
+            <PasswordBox x:Name="ConfirmPasswordBox"/>
+            <Button Content="Зарегистрироваться" Click="RegisterButton_Click" Style="{StaticResource AddButton}"/>
+            <Button Content="Назад" Click="BackButton_Click" Style="{StaticResource NavigationButtonStyle}"/>
         </StackPanel>
     </Grid>
 </Page>
