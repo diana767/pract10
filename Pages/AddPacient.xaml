@@ -3,22 +3,124 @@
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:validators="clr-namespace:_7.ValidationRules"
       mc:Ignorable="d" 
       d:DesignHeight="500" d:DesignWidth="800"
       Title="AddPacient"
-        Background="{DynamicResource WindowBackground}">
+      Background="{DynamicResource WindowBackground}">
 
     <Grid>
         <StackPanel Style="{StaticResource FormStackPanelStyle}">
             <TextBlock Text="Форма Добавление пациента" Style="{StaticResource HeaderTextStyle}"/>
+
+          
             <TextBlock Text="Фамилия:"/>
-            <TextBox Text="{Binding LastName, Mode=TwoWay}"/>
+            <TextBox x:Name="LastNameTextBox">
+                <TextBox.Text>
+                    <Binding Path="LastName" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:TextOnlyValidationRule FieldName="Фамилия"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=LastNameTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+           
             <TextBlock Text="Имя:"/>
-            <TextBox Text="{Binding Name, Mode=TwoWay}"/>
+            <TextBox x:Name="NameTextBox">
+                <TextBox.Text>
+                    <Binding Path="Name" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:TextOnlyValidationRule FieldName="Имя"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=NameTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+           
             <TextBlock Text="Отчество:"/>
-            <TextBox Text="{Binding MiddleName, Mode=TwoWay}"/>
+            <TextBox x:Name="MiddleNameTextBox">
+                <TextBox.Text>
+                    <Binding Path="MiddleName" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:TextOnlyValidationRule FieldName="Отчество"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=MiddleNameTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+         
             <TextBlock Text="Дата рождения:"/>
-            <TextBox Text="{Binding Birthday, Mode=TwoWay}"/>
+            <TextBox x:Name="BirthdayTextBox" TextChanged="BirthdayTextBox_TextChanged">
+                <TextBox.Text>
+                    <Binding Path="Birthday" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:DateValidationRule FieldName="Дата рождения"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=BirthdayTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+         
+            <TextBlock Text="Телефон:"/>
+            <TextBox x:Name="PhoneTextBox">
+                <TextBox.Text>
+                    <Binding Path="Phone" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:PhoneValidationRule/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=PhoneTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+           
+            <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                <TextBlock Text="Возраст:" Style="{StaticResource BoldTextStyle}"/>
+                <TextBlock Text="{Binding Age}" Margin="5,0,0,0"/>
+                <TextBlock Text="лет," Margin="5,0,0,0"/>
+                <TextBlock Text="{Binding AgeStatus}" Margin="5,0,0,0" Foreground="DarkBlue"/>
+            </StackPanel>
+
             <Button Content="Добавить пациента" Click="AddPatientButton_Click" Style="{StaticResource AddButton}"/>
             <Button Content="Назад" Click="BackButton_Click" Style="{StaticResource NavigationButtonStyle}"/>
         </StackPanel>

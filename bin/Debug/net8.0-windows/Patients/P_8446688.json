@@ -1,0 +1,29 @@
+{
+  "Phone": "",
+  "Year": 0,
+  "Name": "ек",
+  "LastName": "ек",
+  "MiddleName": "ек",
+  "Birthday": "10.10.2000",
+  "LastAppointment": "06.11.2025",
+  "LastDoctor": 19271,
+  "Diagnosis": "аппап",
+  "Recomendations": "папаапаап",
+  "Id": 8446688,
+  "AppointmentHistories": [
+    {
+      "Date": "06.11.2025",
+      "DoctorId": 19271,
+      "Diagnosis": "аппап",
+      "Recomendations": "папаапаап",
+      "DoctorLastName": "43",
+      "DoctorName": "43",
+      "DoctorMiddleName": "34",
+      "DoctorFullName": "43 43 34"
+    }
+  ],
+  "Age": 25,
+  "AgeStatus": "Совершеннолетний",
+  "PhoneNumberFormatted": "",
+  "DaysSinceLastAppointment": "Прошло дней с последнего приема: 0"
+}

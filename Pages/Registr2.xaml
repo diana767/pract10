@@ -3,6 +3,7 @@
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:validators="clr-namespace:_7.ValidationRules"
       xmlns:local="clr-namespace:_7.Pages"
       mc:Ignorable="d" 
       Title="Registr2"
@@ -11,18 +12,91 @@
     <Grid>
         <StackPanel Style="{StaticResource FormStackPanelStyle}">
             <TextBlock Text="Форма регистрации пользователя" Style="{StaticResource HeaderTextStyle}"/>
+
             <TextBlock Text="Фамилия:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding LastName, Mode=TwoWay}"/>
+            <TextBox x:Name="LastNameTextBox">
+                <TextBox.Text>
+                    <Binding Path="LastName" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:TextOnlyValidationRule FieldName="Фамилия"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=LastNameTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
             <TextBlock Text="Имя:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding Name, Mode=TwoWay}"/>
+            <TextBox x:Name="NameTextBox">
+                <TextBox.Text>
+                    <Binding Path="Name" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:TextOnlyValidationRule FieldName="Имя"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=NameTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+           
             <TextBlock Text="Отчество:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding MiddleName, Mode=TwoWay}"/>
+            <TextBox x:Name="MiddleNameTextBox">
+                <TextBox.Text>
+                    <Binding Path="MiddleName" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:TextOnlyValidationRule FieldName="Отчество"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=MiddleNameTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+            
             <TextBlock Text="Специальность:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding Specialisation, Mode=TwoWay}"/>
+            <TextBox x:Name="SpecialisationTextBox">
+                <TextBox.Text>
+                    <Binding Path="Specialisation" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:RequiredRule FieldName="Специальность" MinLength="3"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=SpecialisationTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
             <TextBlock Text="Пароль:" Style="{StaticResource SubHeaderTextStyle}"/>
             <PasswordBox x:Name="PasswordBox" PasswordChanged="PasswordBox_PasswordChanged"/>
+
             <TextBlock Text="Подтверждение пароля:" Style="{StaticResource SubHeaderTextStyle}"/>
             <PasswordBox x:Name="ConfirmPasswordBox"/>
+
             <Button Content="Зарегистрироваться" Click="RegisterButton_Click" Style="{StaticResource AddButton}"/>
             <Button Content="Назад" Click="BackButton_Click" Style="{StaticResource NavigationButtonStyle}"/>
         </StackPanel>

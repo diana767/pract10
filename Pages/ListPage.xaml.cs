@@ -6,6 +6,7 @@ using System.Linq;
 using System.Text.Json;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Navigation;
 
 namespace _7.Pages
 {
@@ -27,10 +28,15 @@ namespace _7.Pages
             CurrentDoctor = doctor;
             LoadDoctorsAndPatients();
             UpdateSystemInfo();
+
+            this.Loaded += ListPage_Loaded;
         }
 
-       
-      
+
+        private void ListPage_Loaded(object sender, RoutedEventArgs e)
+        {
+            RefreshPatientsList();
+        }
 
         private void LoadDoctorsAndPatients()
         {
@@ -57,7 +63,7 @@ namespace _7.Pages
                 }
             }
 
-            // Загрузка пациентов
+          
             if (Directory.Exists("Patients"))
             {
                 foreach (var file in Directory.GetFiles("Patients", "P_*.json"))
@@ -84,6 +90,44 @@ namespace _7.Pages
             {
                 CurrentDoctor = doctors.First();
             }
+        }
+
+        private void RefreshPatientsList()
+        {
+            
+            var previouslySelectedId = SelectedPatient?.Id;
+
+            patients.Clear();
+            Patients.Clear();
+
+            if (Directory.Exists("Patients"))
+            {
+                foreach (var file in Directory.GetFiles("Patients", "P_*.json"))
+                {
+                    try
+                    {
+                        string json = File.ReadAllText(file);
+                        var patient = JsonSerializer.Deserialize<Patient>(json);
+                        if (patient != null)
+                        {
+                            patients.Add(patient);
+                            Patients.Add(patient);
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show($"Ошибка загрузки пациента: {ex.Message}");
+                    }
+                }
+            }
+
+           
+            if (previouslySelectedId.HasValue)
+            {
+                SelectedPatient = Patients.FirstOrDefault(p => p.Id == previouslySelectedId.Value);
+            }
+
+            UpdateSystemInfo();
         }
 
         private void UpdateSystemInfo()
@@ -138,6 +182,12 @@ namespace _7.Pages
         private void Priom_Click(object sender, RoutedEventArgs e)
         {
             NavigationService.Navigate(new Priom());
+        }
+
+        private void RefreshButton_Click(object sender, RoutedEventArgs e)
+        {
+            RefreshPatientsList();
+            MessageBox.Show("Список пациентов обновлен!");
         }
     }
 }

@@ -3,6 +3,7 @@
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:validators="clr-namespace:_7.ValidationRules"
       mc:Ignorable="d" 
       Title="IzmPacient"
       Background="{DynamicResource WindowBackground}">
@@ -11,23 +12,125 @@
         <StackPanel Style="{StaticResource FormStackPanelStyle}">
             <TextBlock Text="Изменение информации о пациенте" Style="{StaticResource HeaderTextStyle}"/>
 
+           
             <TextBlock Text="Фамилия:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding LastName, Mode=TwoWay}"/>
+            <TextBox x:Name="LastNameTextBox">
+                <TextBox.Text>
+                    <Binding Path="LastName" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:TextOnlyValidationRule FieldName="Фамилия"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=LastNameTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
 
+         
             <TextBlock Text="Имя:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding Name, Mode=TwoWay}"/>
+            <TextBox x:Name="NameTextBox">
+                <TextBox.Text>
+                    <Binding Path="Name" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:TextOnlyValidationRule FieldName="Имя"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=NameTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
 
+           
             <TextBlock Text="Отчество:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding MiddleName, Mode=TwoWay}"/>
+            <TextBox x:Name="MiddleNameTextBox">
+                <TextBox.Text>
+                    <Binding Path="MiddleName" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:TextOnlyValidationRule FieldName="Отчество"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=MiddleNameTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
 
+            
             <TextBlock Text="Дата рождения:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding Birthday, Mode=TwoWay}"/>
+            <TextBox x:Name="BirthdayTextBox">
+                <TextBox.Text>
+                    <Binding Path="Birthday" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:DateValidationRule FieldName="Дата рождения"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=BirthdayTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
 
+            
             <TextBlock Text="Последний прием:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding LastAppointment, Mode=TwoWay}"/>
+            <TextBox x:Name="LastAppointmentTextBox">
+                <TextBox.Text>
+                    <Binding Path="LastAppointment" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:DateValidationRule FieldName="Последний прием" AllowFutureDates="True"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=LastAppointmentTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
 
+           
             <TextBlock Text="Последний доктор:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox Text="{Binding LastDoctor, Mode=TwoWay}"/>
+            <TextBox x:Name="LastDoctorTextBox">
+                <TextBox.Text>
+                    <Binding Path="LastDoctor" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:NumberValidationRule FieldName="ID доктора" MinValue="1"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=LastDoctorTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
 
             <Button Content="Сохранить" Click="SaveButton_Click" Style="{StaticResource AddButton}"/>
             <Button Content="Назад" Click="BackButton_Click" Style="{StaticResource NavigationButtonStyle}"/>

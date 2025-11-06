@@ -24,6 +24,7 @@
         <StackPanel Grid.Row="0" Grid.ColumnSpan="2" Style="{StaticResource ButtonPanelStyle}">
             <Button Click="AddButton_Click" Style="{StaticResource AddButton}"/>
             <Button Content="Начать приём" Click="Priom_Click" Style="{StaticResource ActionButton}"/>
+            <Button Click="RefreshButton_Click" Style="{StaticResource Buttonnn}"/>
             <Button Click="DeleteItem_Click" Style="{StaticResource DeleteButton}"/>
         </StackPanel>
 
@@ -50,15 +51,22 @@
                                 </StackPanel>
                                 <StackPanel Style="{StaticResource HorizontalPanelStyle}">
                                     <TextBlock Text="Дата рождения: " Style="{StaticResource BoldTextStyle}"/>
-                                    <TextBlock Text="{Binding Birthday}"/>
+                                    <TextBlock Text="{Binding Birthday, StringFormat={}{0:dd.MM.yyyy}}"/>
+                                </StackPanel>
+                                <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                                    <TextBlock Text="Телефон: " Style="{StaticResource BoldTextStyle}"/>
+                                    <TextBlock Text="{Binding PhoneNumberFormatted}"/>
+                                </StackPanel>
+                                <StackPanel Style="{StaticResource HorizontalPanelStyle}">
+                                    <TextBlock Text="Возраст: " Style="{StaticResource BoldTextStyle}"/>
+                                    <TextBlock Text="{Binding Age}"/>
+                                    <TextBlock Text=" лет ("/>
+                                    <TextBlock Text="{Binding AgeStatus}" FontWeight="Bold"/>
+                                    <TextBlock Text=")"/>
                                 </StackPanel>
                                 <StackPanel Style="{StaticResource HorizontalPanelStyle}">
                                     <TextBlock Text="Последний прием: " Style="{StaticResource BoldTextStyle}"/>
                                     <TextBlock Text="{Binding LastAppointment}"/>
-                                </StackPanel>
-                                <StackPanel Style="{StaticResource HorizontalPanelStyle}">
-                                    <TextBlock Text="Последний врач: " Style="{StaticResource BoldTextStyle}"/>
-                                    <TextBlock Text="{Binding LastDoctor}"/>
                                 </StackPanel>
                             </StackPanel>
                         </Border>

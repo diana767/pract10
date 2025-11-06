@@ -122,5 +122,10 @@ namespace _7.Pages
         {
             NavigationService.GoBack();
         }
+
+        private void LastNameTextBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+
+        }
     }
 }

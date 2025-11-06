@@ -15,8 +15,24 @@ namespace _7
         private string _diagnosis = "";
         private string _recomendations = "";
         private int _id;
+        private int _year;
+        private string _phone = "";
         private List<AppointmentHistory> _appointmentHistories = new List<AppointmentHistory>();
 
+       
+
+        public string Phone
+        {
+            get => _phone;
+            set { _phone = value; OnPropertyChanged(); OnPropertyChanged(nameof(PhoneNumberFormatted)); }
+            
+        }
+
+        public int Year
+        {
+            get => _year;
+            set { _year = value; OnPropertyChanged(); }
+        }
         public string Name
         {
             get => _name;
@@ -88,10 +104,80 @@ namespace _7
         }
 
         public event PropertyChangedEventHandler PropertyChanged;
-        protected void OnPropertyChanged([CallerMemberName] string propName = null)
+        public void OnPropertyChanged([CallerMemberName] string propName = null)
         {
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propName));
+
+            
+            if (propName == nameof(Birthday))
+            {
+                OnPropertyChanged(nameof(Age));
+                OnPropertyChanged(nameof(AgeStatus));
+            }
+
+           
+            if (propName == nameof(AppointmentHistories))
+            {
+                OnPropertyChanged(nameof(DaysSinceLastAppointment));
+            }
         }
+
+        public int Age
+        {
+            get
+            {
+                if (DateTime.TryParse(Birthday, out DateTime birthDate))
+                {
+                    var today = DateTime.Today;
+                    var age = today.Year - birthDate.Year;
+                    if (birthDate > today.AddYears(-age)) age--;
+                    return age;
+                }
+                return 0;
+            }
+        }
+
+        public string AgeStatus => Age >= 18 ? "Совершеннолетний" : "Несовершеннолетний";
+
+        public string PhoneNumberFormatted
+        {
+            get
+            {
+                var phone = Phone ?? "";
+                if (phone.Length == 11 && phone.StartsWith("7"))
+                {
+                    return $"+7 ({phone.Substring(1, 3)}) {phone.Substring(4, 3)}-{phone.Substring(7, 2)}-{phone.Substring(9, 2)}";
+                }
+                if (phone.Length == 11 && phone.StartsWith("8"))
+                {
+                    return $"8 ({phone.Substring(1, 3)}) {phone.Substring(4, 3)}-{phone.Substring(7, 2)}-{phone.Substring(9, 2)}";
+                }
+                return phone;
+            }
+        }
+
+        public string DaysSinceLastAppointment
+        {
+            get
+            {
+                if (AppointmentHistories == null || AppointmentHistories.Count == 0)
+                    return "Первый прием в клинике";
+
+                var lastAppointment = AppointmentHistories
+                    .Where(a => DateTime.TryParse(a.Date, out _))
+                    .OrderByDescending(a => DateTime.Parse(a.Date))
+                    .FirstOrDefault();
+
+                if (lastAppointment != null && DateTime.TryParse(lastAppointment.Date, out DateTime lastDate))
+                {
+                    var days = (DateTime.Today - lastDate).Days;
+                    return $"Прошло дней с последнего приема: {days}";
+                }
+
+                return "Первый прием в клинике";
+            }
+        }
+
 
     }
 

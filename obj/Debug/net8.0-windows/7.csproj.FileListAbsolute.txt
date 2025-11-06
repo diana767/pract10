@@ -38,3 +38,4 @@ C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Styles\Theme\Default.baml
 C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Styles\UI\Button.baml
 C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\App.baml
 C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\Styles\UI\Common.baml
+C:\Users\User\Desktop\7\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs

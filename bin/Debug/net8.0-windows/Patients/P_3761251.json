@@ -1,0 +1,18 @@
+{
+  "Phone": "89530500862",
+  "Year": 0,
+  "Name": "авва",
+  "LastName": "ава",
+  "MiddleName": "авав",
+  "Birthday": "10.10.2000",
+  "LastAppointment": "06.11.2025",
+  "LastDoctor": 19271,
+  "Diagnosis": "",
+  "Recomendations": "",
+  "Id": 3761251,
+  "AppointmentHistories": [],
+  "Age": 25,
+  "AgeStatus": "Совершеннолетний",
+  "PhoneNumberFormatted": "8 (953) 050-08-62",
+  "DaysSinceLastAppointment": "Первый прием в клинике"
+}

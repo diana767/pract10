@@ -14,7 +14,6 @@ namespace _7.Pages
         private List<Patient> patients = new List<Patient>();
         public Patient CurrentPatient { get; set; } = new Patient();
 
-       
         public AddPacient()
         {
             InitializeComponent();
@@ -27,13 +26,6 @@ namespace _7.Pages
             InitializeComponent();
             this.DataContext = CurrentPatient;
             patients = patientList;
-
-          
-            if (currentDoctor != null)
-            {
-                
-            }
-
             LoadDoctorsAndPatients();
         }
 
@@ -45,12 +37,34 @@ namespace _7.Pages
 
         private void AddPatientButton_Click(object sender, RoutedEventArgs e)
         {
+           
             if (string.IsNullOrWhiteSpace(CurrentPatient.LastName) ||
                 string.IsNullOrWhiteSpace(CurrentPatient.Name) ||
                 string.IsNullOrWhiteSpace(CurrentPatient.MiddleName) ||
                 string.IsNullOrWhiteSpace(CurrentPatient.Birthday))
             {
                 MessageBox.Show("Заполните все обязательные поля пациента!");
+                return;
+            }
+
+           
+            if (!DateTime.TryParse(CurrentPatient.Birthday, out DateTime birthDate))
+            {
+                MessageBox.Show("Неверный формат даты рождения!");
+                return;
+            }
+
+           
+            if (birthDate > DateTime.Today)
+            {
+                MessageBox.Show("Дата рождения не может быть в будущем!");
+                return;
+            }
+
+            
+            if (birthDate < DateTime.Today.AddYears(-150))
+            {
+                MessageBox.Show("Дата рождения не может быть раньше 150 лет назад!");
                 return;
             }
 
@@ -76,6 +90,7 @@ namespace _7.Pages
                 Name = CurrentPatient.Name,
                 MiddleName = CurrentPatient.MiddleName,
                 Birthday = CurrentPatient.Birthday,
+                Phone = CurrentPatient.Phone,
                 LastAppointment = DateTime.Now.ToString("dd.MM.yyyy"),
                 LastDoctor = currentDoctor.Id,
                 Diagnosis = CurrentPatient.Diagnosis,
@@ -91,16 +106,21 @@ namespace _7.Pages
                 File.WriteAllText(filePath, json);
                 patients.Add(newPatient);
 
+                
                 CurrentPatient.LastName = "";
                 CurrentPatient.Name = "";
                 CurrentPatient.MiddleName = "";
                 CurrentPatient.Birthday = "";
+                CurrentPatient.Phone = "";
                 CurrentPatient.Diagnosis = "";
                 CurrentPatient.Recomendations = "";
 
-                MessageBox.Show($"Пациент добавлен! ID: {newId}");
+               
+                CurrentPatient.OnPropertyChanged(nameof(CurrentPatient.Age));
+                CurrentPatient.OnPropertyChanged(nameof(CurrentPatient.AgeStatus));
 
-                
+                MessageBox.Show($"Пациент добавлен! ID: {newId}\nВозраст: {newPatient.Age} лет ({newPatient.AgeStatus})");
+
                 NavigationService.GoBack();
             }
             catch (Exception ex)
@@ -117,7 +137,6 @@ namespace _7.Pages
         private void LoadDoctorsAndPatients()
         {
             doctors.Clear();
-           
 
             if (Directory.Exists("Doctors"))
             {
@@ -137,7 +156,6 @@ namespace _7.Pages
                 }
             }
 
-           
             if (patients.Count == 0 && Directory.Exists("Patients"))
             {
                 foreach (var file in Directory.GetFiles("Patients", "P_*.json"))
@@ -155,6 +173,14 @@ namespace _7.Pages
                     }
                 }
             }
+        }
+
+        
+        private void BirthdayTextBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+            
+            CurrentPatient.OnPropertyChanged(nameof(CurrentPatient.Age));
+            CurrentPatient.OnPropertyChanged(nameof(CurrentPatient.AgeStatus));
         }
     }
 }

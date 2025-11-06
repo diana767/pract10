@@ -3,18 +3,56 @@
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:validators="clr-namespace:_7.ValidationRules"
       xmlns:local="clr-namespace:_7.Pages"
       mc:Ignorable="d" 
-      Title="Registr"
+      Title="Registr" Height="852" Width="960"
       Background="{DynamicResource WindowBackground}">
 
     <Grid>
         <StackPanel Style="{StaticResource FormStackPanelStyle}">
             <TextBlock Text="Форма входа пользователя" Style="{StaticResource HeaderTextStyle}"/>
+
+           
             <TextBlock Text="ID:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox x:Name="LoginIdTextBox"/>
+            <TextBox x:Name="LoginIdTextBox">
+                <TextBox.Text>
+                    <Binding Path="Id" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:NumberValidationRule FieldName="ID" MinValue="1"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=LoginIdTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+           
             <TextBlock Text="Пароль:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox x:Name="LoginPasswordTextBox"/>
+            <TextBox x:Name="LoginPasswordTextBox">
+                <TextBox.Text>
+                    <Binding Path="Password" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:RequiredRule FieldName="Пароль" MinLength="4"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=LoginPasswordTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
             <Button Content="Войти" Click="LoginButton_Click" Style="{StaticResource AddButton}"/>
             <Button Content="Зарегистрироваться" Click="Button_Click"/>
         </StackPanel>

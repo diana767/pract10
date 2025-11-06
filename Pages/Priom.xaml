@@ -3,6 +3,7 @@
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:validators="clr-namespace:_7.ValidationRules"
       mc:Ignorable="d" 
       d:DesignHeight="500" d:DesignWidth="800"
       Title="Priom"
@@ -70,15 +71,52 @@
             </ListView>
         </StackPanel>
 
-       
+
         <StackPanel Grid.Row="1" Grid.Column="1" Style="{StaticResource ContentPanelStyle}">
             <TextBlock Text="Новый прием пациента" Style="{StaticResource HeaderTextStyle}"/>
 
+            <TextBlock Text="{Binding CurrentPatient.DaysSinceLastAppointment}" 
+               Style="{StaticResource SubHeaderTextStyle}" 
+               Foreground="DarkRed" FontWeight="Bold"/>
+
+           
             <TextBlock Text="Диагноз:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox x:Name="DiagnosisTextBox" Style="{StaticResource InputTextBoxStyle}"/>
+            <TextBox x:Name="DiagnosisTextBox">
+                <TextBox.Text>
+                    <Binding Path="Diagnosis" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:RequiredRule FieldName="Диагноз" MinLength="3"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=DiagnosisTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
 
             <TextBlock Text="Рекомендации:" Style="{StaticResource SubHeaderTextStyle}"/>
-            <TextBox x:Name="RecomendationsTextBox" Style="{StaticResource MultilineTextBoxStyle}"/>
+            <TextBox x:Name="RecomendationsTextBox" Style="{StaticResource MultilineTextBoxStyle}">
+                <TextBox.Text>
+                    <Binding Path="Recomendations" Mode="TwoWay" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <validators:RequiredRule FieldName="Рекомендации" MinLength="5"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <ItemsControl Foreground="Red" FontSize="12"
+                        ItemsSource="{Binding ElementName=RecomendationsTextBox, Path=(Validation.Errors)}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
 
             <StackPanel Style="{StaticResource ButtonPanelStyle}">
                 <Button Content="Сохранить прием" Click="SaveAppointmentButton_Click" Style="{StaticResource AddButton}"/>
